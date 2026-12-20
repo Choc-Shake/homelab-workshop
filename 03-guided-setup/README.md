@@ -206,6 +206,10 @@ Change `"8080:80/tcp"` to `"8090:80/tcp"` and use http://localhost:8090/admin.
 
 Pi-hole might still be starting (check `docker compose logs`). If it keeps happening, the Wi-Fi might be blocking outside DNS servers. Ask one of us for the campus DNS server address, put it in `FTLCONF_dns_upstreams`, uncomment that line, and run `docker compose up -d`.
 
+### Step 4 doesn't block anything
+
+Pi-hole downloads its blocklist from GitHub the first time it starts. If that failed, the list is empty. Check `docker compose logs` for a list that was "inaccessible", then run `docker exec pihole pihole -g` to try the download again.
+
 ### Can't log in
 
 The password is whatever was in `compose.yaml` the first time Pi-hole started. Reset it with `docker exec -it pihole pihole setpassword`.

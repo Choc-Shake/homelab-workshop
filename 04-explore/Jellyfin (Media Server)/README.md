@@ -9,7 +9,7 @@ Your own Netflix for your own movies, shows and music, with posters, description
 Run everything from this folder.
 
 1. Make a movies folder: `mkdir -p media/movies` and put a video in it. If you don't have one, Big Buck Bunny is a free short film from the Blender Foundation: https://peach.blender.org/download/
-2. `docker compose up -d` and go to http://localhost:8096
+2. `docker compose up -d` and go to http://localhost:8096. The first start takes about 30 seconds, and the page shows an error until it's ready, so give it a moment and refresh.
 3. Go through the setup. When it asks for a library, pick Movies and use the folder `/media/movies`. That's the path inside the container; the volume line connects it to your `media` folder.
 4. Let it scan, then hit play.
 

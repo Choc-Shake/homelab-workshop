@@ -75,6 +75,6 @@ Containers keep running in the background and use RAM. Stop them with `docker co
 
 ## Help
 
-During the workshop, put your hand up. After, ask in #workshop-help with your OS, the command you ran, and a screenshot of the error.
+During the workshop, put your hand up. After, ask in the Computer Engineering Club Discord with your OS, the command you ran, and a screenshot of the error.
 
 If something in a guide is wrong or out of date, open an issue or a PR.

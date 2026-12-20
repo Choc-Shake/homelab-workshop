@@ -8,7 +8,9 @@ A Minecraft Java Edition server, using the `itzg/minecraft-server` image. It han
 
 Run everything from this folder.
 
-1. `docker compose up -d`, then `docker compose logs -f` until it says Done. The first start takes a minute or two because it's downloading the server.
+The compose file sets `EULA: "TRUE"`, which means you're agreeing to the [Minecraft EULA](https://aka.ms/MinecraftEULA). Read it before you start the server.
+
+1. `docker compose up -d`, then `docker compose logs -f` until it says Done. The first start takes a minute or two because it's downloading the server, so it needs internet the first time.
 2. In Minecraft Java Edition: Multiplayer → Direct Connection → `localhost`
 3. To run server commands: `docker exec -i minecraft rcon-cli`, then try `time set day` or `op <your-username>`. `exit` to leave.
 

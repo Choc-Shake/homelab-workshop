@@ -40,7 +40,7 @@ Docker Desktop is free for personal and education use.
 If you have Git:
 
 ```bash
-git clone <this-repo-url> homelab-workshop
+git clone https://github.com/Choc-Shake/homelab-workshop.git homelab-workshop
 ```
 
 If not, click **Code → Download ZIP** on the GitHub page and unzip it somewhere easy to find, like your Desktop.
@@ -61,6 +61,8 @@ You'll notice we don't give you a script that does this for you. Running scripts
 
 If there are apps in [04 Explore](04-explore/) you already know you want to try, pull those too while you're on home internet: go into the app's folder and run `docker compose pull`. Have a look at its `compose.yaml` first so you know what you're downloading.
 
+Minecraft is the one exception: it downloads the server itself the first time it starts, not when you pull. If you want to try it, start it once at home too.
+
 ## 4. Make sure it works
 
 ```bash
@@ -79,7 +81,7 @@ The first one should print "Hello from Docker!" and the second should print a ve
 | "WSL 2 installation is incomplete" (Windows) | Open PowerShell as admin, run `wsl --install`, restart. |
 | "Virtualization not enabled" | Turn on VT-x / AMD-V in your BIOS. |
 
-Still stuck? Post in #workshop-help with your OS, the command, and a screenshot.
+Still stuck? Ask in the Computer Engineering Club Discord with your OS, the command, and a screenshot, or find one of us at the workshop.
 
 ## Bring
 
